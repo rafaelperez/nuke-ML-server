@@ -24,3 +24,7 @@ checkpoints/
 data/
 serverlocal/
 densepose/
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml
